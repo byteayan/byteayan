@@ -33,6 +33,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [openfoodfacts/openfoodfacts-js#1039](https://github.com/openfoodfacts/openfoodfacts-js/pull/1039) — feat: add getExternalSources and a helper for external panel URLs
 - [openfoodfacts/openfoodfacts-explorer#2181](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2181) — feat(preferences): add expand all, collapse all and reset to defaults
 - [openfoodfacts/openfoodfacts-explorer#2076](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2076) — feat(compare): explain the scores in the comparison table
 - [openfoodfacts/openfoodfacts-explorer#2075](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2075) — fix(edit): stop truncating the energy inputs in the nutrition step
@@ -53,4 +54,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-11-19 15:11 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-11-29 14:58 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
