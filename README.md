@@ -24,7 +24,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 | Project | PRs | Focus |
 | --- | --- | --- |
 | [Apache HugeGraph](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aapache%2Fhugegraph+repo%3Aapache%2Fhugegraph-doc) | 16 merged · 0 open | Server, PD and Store fixes, non-root Docker images, RocksDB memory sizing, crash diagnostics, deployment docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3432">#3432</a> — fix(store): survive bad cgroup paths and honor a command-line memory bu…</sub> |
-| [Open Food Facts](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aopenfoodfacts%2Fopenfoodfacts-explorer+repo%3Aopenfoodfacts%2Fopen-prices-frontend) | 8 merged · 1 open | Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI.<br><sub>Latest: <a href="https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2181">#2181</a> — feat(preferences): add expand all, collapse all and reset to defaults</sub> |
+| [Open Food Facts](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aopenfoodfacts%2Fopenfoodfacts-explorer+repo%3Aopenfoodfacts%2Fopen-prices-frontend) | 8 merged · 2 open | Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI.<br><sub>Latest: <a href="https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2181">#2181</a> — feat(preferences): add expand all, collapse all and reset to defaults</sub> |
 | [Zulip](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Azulip%2Fzulip) | 1 merged · 1 open | Cache flushing when email visibility changes, status emoji rendering.<br><sub>Latest: <a href="https://github.com/zulip/zulip/pull/40192">#40192</a> — user_settings: Flush caches keyed by old email on visibility change.</sub> |
 | [Rocket.Chat](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3ARocketChat%2FRocket.Chat) | 0 merged · 2 open | UI fixes for the home page and the emoji picker.<br><sub>Open: <a href="https://github.com/RocketChat/Rocket.Chat/pull/42158">#42158</a> — fix: custom category never highlighted in the emoji picker header</sub> |
 | [Doodle (Creative Scala)](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Acreativescala%2Fdoodle) | 1 merged · 0 open | `renderToTag` for the Scala.js SVG backend.<br><sub>Latest: <a href="https://github.com/creativescala/doodle/pull/243">#243</a> — Add Svg.renderToTag / Canvas.renderToTag for SVG backend</sub> |
@@ -33,6 +33,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [openfoodfacts/openfoodfacts-explorer#2302](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2302) — fix(scoring): follow the server rules for unknown matches
 - [openfoodfacts/openfoodfacts-web#1142](https://github.com/openfoodfacts/openfoodfacts-web/pull/1142) — fix(faq): restore the forum and contact links in en, de and es
 - [openfoodfacts/openfoodfacts-js#1039](https://github.com/openfoodfacts/openfoodfacts-js/pull/1039) — feat: add getExternalSources and a helper for external panel URLs
 - [openfoodfacts/openfoodfacts-explorer#2076](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2076) — feat(compare): explain the scores in the comparison table
@@ -53,4 +54,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-11-29 23:39 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-11-30 18:41 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
