@@ -11,7 +11,7 @@ Open source contributor · Apache HugeGraph & Open Food Facts · Java server wor
 
 </div>
 
-I contribute bug fixes, cleanups and docs to open source projects. **34 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
+I contribute bug fixes, cleanups and docs to open source projects. **35 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
 
 On [Apache HugeGraph](https://github.com/apache/hugegraph) I work across the Server, PD and Store modules and their Docker and Helm setup: running the images as a non-root user, sizing the RocksDB memory budget from available memory, keeping crash diagnostics after a container restart, binding locally loaded graphs in Gremlin Server, removing dead scheduler and election code, and updating the docs to match.
 
@@ -34,7 +34,6 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 Open pull requests in upstream projects (refreshed automatically).
 
 - [openfoodfacts/openfoodfacts-explorer#2302](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2302) — fix(scoring): follow the server rules for unknown matches
-- [openfoodfacts/openfoodfacts-web#1142](https://github.com/openfoodfacts/openfoodfacts-web/pull/1142) — fix(faq): restore the forum and contact links in en, de and es
 - [openfoodfacts/openfoodfacts-js#1039](https://github.com/openfoodfacts/openfoodfacts-js/pull/1039) — feat: add getExternalSources and a helper for external panel URLs
 - [openfoodfacts/openfoodfacts-explorer#2076](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2076) — feat(compare): explain the scores in the comparison table
 - [zulip/zulip#40237](https://github.com/zulip/zulip/pull/40237) — user_status: Hide status emoji with the plain-text emoji theme.
@@ -54,4 +53,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-11-30 18:41 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-01 14:03 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
