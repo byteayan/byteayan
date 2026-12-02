@@ -33,6 +33,12 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [s-and-ai-ru-6/git-flight-rules#60](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/60) — R12-T060: add a predict-then-run exercise for git log -S
+- [s-and-ai-ru-6/git-flight-rules#59](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/59) — R12-T059: list what set-head --auto needs before you run it
+- [s-and-ai-ru-6/git-flight-rules#58](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/58) — R12-T058: add a guide test for pulling into the wrong branch
+- [s-and-ai-ru-6/git-flight-rules#57](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/57) — R12-T057: add a reproducible failure for same-named branch and tag
+- [s-and-ai-ru-6/git-flight-rules#56](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/56) — R12-T056: compare rebase -i @{u} with reset --soft @{u}
+- [openfoodfacts/openfoodfacts-web#1154](https://github.com/openfoodfacts/openfoodfacts-web/pull/1154) — docs(faq): add five community questions from the FAQ form
 - [openfoodfacts/openfoodfacts-explorer#2302](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2302) — fix(scoring): follow the server rules for unknown matches
 - [openfoodfacts/openfoodfacts-js#1039](https://github.com/openfoodfacts/openfoodfacts-js/pull/1039) — feat: add getExternalSources and a helper for external panel URLs
 - [openfoodfacts/openfoodfacts-explorer#2076](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2076) — feat(compare): explain the scores in the comparison table
@@ -53,4 +59,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-12-01 14:03 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-02 14:52 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
