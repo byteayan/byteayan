@@ -32,6 +32,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [openfoodfacts/openfoodfacts-contents#1](https://github.com/openfoodfacts/openfoodfacts-contents/pull/1) — fix(preview): let the preview frame fill the pane
 - [s-and-ai-ru-6/git-flight-rules#60](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/60) — R12-T060: add a predict-then-run exercise for git log -S
 - [s-and-ai-ru-6/git-flight-rules#59](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/59) — R12-T059: list what set-head --auto needs before you run it
 - [s-and-ai-ru-6/git-flight-rules#58](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/58) — R12-T058: add a guide test for pulling into the wrong branch
@@ -56,4 +57,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-12-05 00:35 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-08 09:40 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
