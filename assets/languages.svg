@@ -8,26 +8,26 @@
 <text x="25" y="35" class="title">Languages in my PRs</text>
 <clipPath id="bar"><rect x="25" y="52" width="395" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="52" width="138.71" height="8" fill="#b07219"/>
-<rect x="163.71" y="52" width="108.40" height="8" fill="#3572A5"/>
-<rect x="272.10" y="52" width="36.90" height="8" fill="#083fa1"/>
-<rect x="309.01" y="52" width="33.99" height="8" fill="#89e051"/>
-<rect x="343.00" y="52" width="32.34" height="8" fill="#3178c6"/>
-<rect x="375.33" y="52" width="10.47" height="8" fill="#cb171e"/>
-<rect x="385.81" y="52" width="34.19" height="8" fill="#8b949e"/>
+<rect x="25.00" y="52" width="126.50" height="8" fill="#b07219"/>
+<rect x="151.50" y="52" width="98.85" height="8" fill="#3572A5"/>
+<rect x="250.35" y="52" width="56.95" height="8" fill="#3178c6"/>
+<rect x="307.30" y="52" width="33.65" height="8" fill="#083fa1"/>
+<rect x="340.95" y="52" width="31.00" height="8" fill="#89e051"/>
+<rect x="371.95" y="52" width="12.16" height="8" fill="#ff3e00"/>
+<rect x="384.11" y="52" width="35.89" height="8" fill="#8b949e"/>
 </g>
 <circle cx="30" cy="83" r="5" fill="#b07219"/>
-<text x="42" y="88" class="label">Java <tspan class="value">35.1%</tspan></text>
+<text x="42" y="88" class="label">Java <tspan class="value">32.0%</tspan></text>
 <circle cx="230" cy="83" r="5" fill="#3572A5"/>
-<text x="242" y="88" class="label">Python <tspan class="value">27.4%</tspan></text>
-<circle cx="30" cy="109" r="5" fill="#083fa1"/>
-<text x="42" y="114" class="label">Markdown <tspan class="value">9.3%</tspan></text>
-<circle cx="230" cy="109" r="5" fill="#89e051"/>
-<text x="242" y="114" class="label">Shell <tspan class="value">8.6%</tspan></text>
-<circle cx="30" cy="135" r="5" fill="#3178c6"/>
-<text x="42" y="140" class="label">TypeScript <tspan class="value">8.2%</tspan></text>
-<circle cx="230" cy="135" r="5" fill="#cb171e"/>
-<text x="242" y="140" class="label">YAML <tspan class="value">2.7%</tspan></text>
+<text x="242" y="88" class="label">Python <tspan class="value">25.0%</tspan></text>
+<circle cx="30" cy="109" r="5" fill="#3178c6"/>
+<text x="42" y="114" class="label">TypeScript <tspan class="value">14.4%</tspan></text>
+<circle cx="230" cy="109" r="5" fill="#083fa1"/>
+<text x="242" y="114" class="label">Markdown <tspan class="value">8.5%</tspan></text>
+<circle cx="30" cy="135" r="5" fill="#89e051"/>
+<text x="42" y="140" class="label">Shell <tspan class="value">7.8%</tspan></text>
+<circle cx="230" cy="135" r="5" fill="#ff3e00"/>
+<text x="242" y="140" class="label">Svelte <tspan class="value">3.1%</tspan></text>
 <circle cx="30" cy="161" r="5" fill="#8b949e"/>
-<text x="42" y="166" class="label">Other <tspan class="value">8.7%</tspan></text>
+<text x="42" y="166" class="label">Other <tspan class="value">9.1%</tspan></text>
 </svg>

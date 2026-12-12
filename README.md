@@ -11,7 +11,7 @@ Open source contributor · Apache HugeGraph & Open Food Facts · Java server wor
 
 </div>
 
-I contribute bug fixes, cleanups and docs to open source projects. **35 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
+I contribute bug fixes, cleanups and docs to open source projects. **36 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
 
 On [Apache HugeGraph](https://github.com/apache/hugegraph) I work across the Server, PD and Store modules and their Docker and Helm setup: running the images as a non-root user, sizing the RocksDB memory budget from available memory, keeping crash diagnostics after a container restart, binding locally loaded graphs in Gremlin Server, removing dead scheduler and election code, and updating the docs to match.
 
@@ -24,7 +24,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 | Project | PRs | Focus |
 | --- | --- | --- |
 | [Apache HugeGraph](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aapache%2Fhugegraph+repo%3Aapache%2Fhugegraph-doc) | 16 merged · 0 open | Server, PD and Store fixes, non-root Docker images, RocksDB memory sizing, crash diagnostics, deployment docs.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3432">#3432</a> — fix(store): survive bad cgroup paths and honor a command-line memory bu…</sub> |
-| [Open Food Facts](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aopenfoodfacts%2Fopenfoodfacts-explorer+repo%3Aopenfoodfacts%2Fopen-prices-frontend) | 8 merged · 2 open | Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI.<br><sub>Latest: <a href="https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2181">#2181</a> — feat(preferences): add expand all, collapse all and reset to defaults</sub> |
+| [Open Food Facts](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Aopenfoodfacts%2Fopenfoodfacts-explorer+repo%3Aopenfoodfacts%2Fopen-prices-frontend) | 8 merged · 3 open | Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI.<br><sub>Latest: <a href="https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2181">#2181</a> — feat(preferences): add expand all, collapse all and reset to defaults</sub> |
 | [Zulip](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Azulip%2Fzulip) | 1 merged · 1 open | Cache flushing when email visibility changes, status emoji rendering.<br><sub>Latest: <a href="https://github.com/zulip/zulip/pull/40192">#40192</a> — user_settings: Flush caches keyed by old email on visibility change.</sub> |
 | [Doodle (Creative Scala)](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Acreativescala%2Fdoodle) | 1 merged · 0 open | `renderToTag` for the Scala.js SVG backend.<br><sub>Latest: <a href="https://github.com/creativescala/doodle/pull/243">#243</a> — Add Svg.renderToTag / Canvas.renderToTag for SVG backend</sub> |
 
@@ -32,7 +32,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
-- [openfoodfacts/openfoodfacts-contents#1](https://github.com/openfoodfacts/openfoodfacts-contents/pull/1) — fix(preview): let the preview frame fill the pane
+- [openfoodfacts/openfoodfacts-explorer#2368](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2368) — feat(contents): add the CMS preview endpoint for openfoodfacts-contents
 - [s-and-ai-ru-6/git-flight-rules#60](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/60) — R12-T060: add a predict-then-run exercise for git log -S
 - [s-and-ai-ru-6/git-flight-rules#59](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/59) — R12-T059: list what set-head --auto needs before you run it
 - [s-and-ai-ru-6/git-flight-rules#58](https://github.com/s-and-ai-ru-6/git-flight-rules/pull/58) — R12-T058: add a guide test for pulling into the wrong branch
@@ -57,4 +57,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-12-08 09:40 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-12 09:08 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
