@@ -72,7 +72,7 @@ def stats_card(rows):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="{height}" viewBox="0 0 400 {height}">',
         STYLE,
         background(400, height),
-        '<text x="25" y="35" class="title">Upstream contributions</text>',
+        '<text x="25" y="35" class="title">Contributions</text>',
     ]
     for i, (label, value) in enumerate(rows):
         y = 70 + 28 * i

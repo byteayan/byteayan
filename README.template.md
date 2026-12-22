@@ -10,7 +10,7 @@ Open source contributor · Apache HugeGraph & Open Food Facts · Java server wor
 
 </div>
 
-I contribute bug fixes, cleanups and docs to open source projects. **{{MERGED_TOTAL}} merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
+I contribute bug fixes, cleanups and docs to open source projects. **{{MERGED_TOTAL}} merged PRs** so far: {{MERGED_UPSTREAM}} in upstream projects, mostly Apache HugeGraph and Open Food Facts, and {{MERGED_TEAM}} in projects I built with a team.
 
 On [Apache HugeGraph](https://github.com/apache/hugegraph) I work across the Server, PD and Store modules and their Docker and Helm setup: running the images as a non-root user, sizing the RocksDB memory budget from available memory, keeping crash diagnostics after a container restart, binding locally loaded graphs in Gremlin Server, removing dead scheduler and election code, and updating the docs to match.
 
@@ -18,20 +18,20 @@ On [Open Food Facts](https://github.com/openfoodfacts) I fix bugs in [Explorer](
 
 Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Alpha-Region-Prototype), a dashboard UI in plain HTML, CSS and JavaScript with hand-rolled canvas charts and an SVG heatmap.
 
-## Upstream work
+## Merged work
 
 {{PROJECTS_TABLE}}
 
 ## Open PRs
 
-Open pull requests in upstream projects (refreshed automatically).
+Pull requests waiting for review or merge (refreshed automatically).
 
 {{OPEN_PRS}}
 
 ## Stats
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Upstream contribution stats"/>
+  <img src="assets/stats.svg" alt="Contribution stats"/>
   <img src="assets/languages.svg" alt="Languages in my pull requests"/>
 </p>
 

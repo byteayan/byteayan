@@ -20,6 +20,9 @@ ASSETS = ROOT / "assets"
 HEADER = "<!-- AUTO-GENERATED from README.template.md — do not edit by hand -->\n"
 UPDATED_RE = re.compile(r"Auto-updated [^·]*·")
 
+TEAM_OWNER = "arshilkxwork"
+
+# "repos" lists single repositories, "owner" covers every repository of an account.
 PROJECTS = [
     {
         "name": "Apache HugeGraph",
@@ -28,8 +31,8 @@ PROJECTS = [
     },
     {
         "name": "Open Food Facts",
-        "repos": ["openfoodfacts/openfoodfacts-explorer", "openfoodfacts/open-prices-frontend"],
-        "focus": "Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI.",
+        "owner": "openfoodfacts",
+        "focus": "Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI. FAQ and content pages for the website.",
     },
     {
         "name": "Zulip",
@@ -45,6 +48,11 @@ PROJECTS = [
         "name": "Doodle (Creative Scala)",
         "repos": ["creativescala/doodle"],
         "focus": "`renderToTag` for the Scala.js SVG backend.",
+    },
+    {
+        "name": "Team projects",
+        "owner": TEAM_OWNER,
+        "focus": "[BriefReady](https://github.com/arshilkxwork/briefready-codewarriors), [DualDrive](https://github.com/arshilkxwork/dualdrive) and [DecisionTrail](https://github.com/arshilkxwork/Hacktober-Fest), built with teammates.",
     },
 ]
 
@@ -95,6 +103,11 @@ def repo_of(pr):
     return "/".join(pr["repository_url"].split("/")[-2:])
 
 
+def belongs(pr, project):
+    repo = repo_of(pr)
+    return repo in project.get("repos", []) or repo.split("/")[0] == project.get("owner")
+
+
 def clean_title(title, limit=72):
     # Drop project-specific tags such as "[p2]" so titles read cleanly in a table.
     title = re.sub(r"^\[[^\]]+\]\s*", "", title)
@@ -106,16 +119,17 @@ def pr_link(pr):
     return f'<a href="{pr["html_url"]}">#{pr["number"]}</a>'
 
 
-def pulls_url(repos):
-    query = f"is:pr author:{USER} " + " ".join(f"repo:{r}" for r in repos)
+def pulls_url(project):
+    scope = [f"user:{project['owner']}"] if "owner" in project else [f"repo:{r}" for r in project["repos"]]
+    query = f"is:pr author:{USER} " + " ".join(scope)
     return "https://github.com/pulls?q=" + urllib.parse.quote_plus(query)
 
 
 def projects_table(merged, opened):
     rows = ["| Project | PRs | Focus |", "| --- | --- | --- |"]
     for p in PROJECTS:
-        m = [pr for pr in merged if repo_of(pr) in p["repos"]]
-        o = [pr for pr in opened if repo_of(pr) in p["repos"]]
+        m = [pr for pr in merged if belongs(pr, p)]
+        o = [pr for pr in opened if belongs(pr, p)]
         if not m and not o:
             continue
         if m:
@@ -124,7 +138,9 @@ def projects_table(merged, opened):
         else:
             note = f"Open: {pr_link(o[0])} — {clean_title(o[0]['title'])}"
         counts = f"{len(m)} merged · {len(o)} open"
-        rows.append(f"| [{p['name']}]({pulls_url(p['repos'])}) | {counts} | {p['focus']}<br><sub>{note}</sub> |")
+        rows.append(f"| [{p['name']}]({pulls_url(p)}) | {counts} | {p['focus']}<br><sub>{note}</sub> |")
+    for repo in sorted({repo_of(pr) for pr in merged if not any(belongs(pr, p) for p in PROJECTS)}):
+        print(f"No table row for {repo}, add it to PROJECTS")
     return "\n".join(rows)
 
 
@@ -143,9 +159,10 @@ def write_if_changed(path, text):
         print(f"{path.name} updated")
 
 
-def render_cards(merged, opened):
+def render_cards(merged, opened, team):
     rows = [
-        ("PRs merged", len(merged)),
+        ("Upstream PRs merged", len(merged) - team),
+        ("Team project PRs merged", team),
         ("PRs open", len(opened)),
         ("Projects contributed to", len({repo_of(pr) for pr in merged + opened})),
     ]
@@ -164,14 +181,17 @@ def render_cards(merged, opened):
 
 
 def main():
-    upstream = f"is:pr author:{USER} -user:{USER}"
-    merged = search(f"{upstream} is:merged")
-    opened = search(f"{upstream} is:open")
-    render_cards(merged, opened)
+    elsewhere = f"is:pr author:{USER} -user:{USER}"
+    merged = search(f"{elsewhere} is:merged")
+    opened = search(f"{elsewhere} is:open")
+    team = sum(repo_of(pr).split("/")[0] == TEAM_OWNER for pr in merged)
+    render_cards(merged, opened, team)
 
     body = (
         TEMPLATE.read_text()
         .replace("{{MERGED_TOTAL}}", str(len(merged)))
+        .replace("{{MERGED_UPSTREAM}}", str(len(merged) - team))
+        .replace("{{MERGED_TEAM}}", str(team))
         .replace("{{PROJECTS_TABLE}}", projects_table(merged, opened))
         .replace("{{OPEN_PRS}}", open_list(opened))
     )
