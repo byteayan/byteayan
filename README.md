@@ -11,7 +11,7 @@ Open source contributor · Apache HugeGraph & Open Food Facts · Java server wor
 
 </div>
 
-I contribute bug fixes, cleanups and docs to open source projects. **42 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
+I contribute bug fixes, cleanups and docs to open source projects. **47 merged upstream PRs** so far, mostly in Apache HugeGraph and Open Food Facts.
 
 On [Apache HugeGraph](https://github.com/apache/hugegraph) I work across the Server, PD and Store modules and their Docker and Helm setup: running the images as a non-root user, sizing the RocksDB memory budget from available memory, keeping crash diagnostics after a container restart, binding locally loaded graphs in Gremlin Server, removing dead scheduler and election code, and updating the docs to match.
 
@@ -32,6 +32,7 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 
 Open pull requests in upstream projects (refreshed automatically).
 
+- [openfoodfacts/openfoodfacts-infrastructure#776](https://github.com/openfoodfacts/openfoodfacts-infrastructure/pull/776) — feat(ovh1-reverse-proxy): redirect old facet and user URLs to Explorer
 - [openfoodfacts/openfoodfacts-explorer#2402](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2402) — fix(scoring): score product lists with the default preferences
 - [openfoodfacts/openfoodfacts-explorer#2368](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2368) — feat(contents): add the CMS preview endpoint for openfoodfacts-contents
 - [openfoodfacts/openfoodfacts-web#1154](https://github.com/openfoodfacts/openfoodfacts-web/pull/1154) — docs(faq): add five community questions from the FAQ form
@@ -52,4 +53,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-12-22 06:30 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-22 18:42 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
