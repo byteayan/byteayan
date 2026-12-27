@@ -11,7 +11,7 @@ Open source contributor · Apache HugeGraph & Open Food Facts · Java server wor
 
 </div>
 
-I contribute bug fixes, cleanups and docs to open source projects. **47 merged PRs** so far: 28 in upstream projects, mostly Apache HugeGraph and Open Food Facts, and 19 in projects I built with a team.
+I contribute bug fixes, cleanups and docs to open source projects. **64 merged PRs** so far: 28 in upstream projects, mostly Apache HugeGraph and Open Food Facts, and 36 in projects I built with a team.
 
 On [Apache HugeGraph](https://github.com/apache/hugegraph) I work across the Server, PD and Store modules and their Docker and Helm setup: running the images as a non-root user, sizing the RocksDB memory budget from available memory, keeping crash diagnostics after a container restart, binding locally loaded graphs in Gremlin Server, removing dead scheduler and election code, and updating the docs to match.
 
@@ -27,12 +27,13 @@ Outside upstream work I'm building [Alpha Region](https://github.com/byteayan/Al
 | [Open Food Facts](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+user%3Aopenfoodfacts) | 10 merged · 11 open | Explorer (SvelteKit) and Open Prices (Vue) fixes: links, forms, the proof assistant, product comparison, CI. FAQ and content pages for the website.<br><sub>Latest: <a href="https://github.com/openfoodfacts/openfoodfacts-contents/pull/1">#1</a> — fix(preview): let the preview frame fill the pane</sub> |
 | [Zulip](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Azulip%2Fzulip) | 1 merged · 1 open | Cache flushing when email visibility changes, status emoji rendering.<br><sub>Latest: <a href="https://github.com/zulip/zulip/pull/40192">#40192</a> — user_settings: Flush caches keyed by old email on visibility change.</sub> |
 | [Doodle (Creative Scala)](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+repo%3Acreativescala%2Fdoodle) | 1 merged · 0 open | `renderToTag` for the Scala.js SVG backend.<br><sub>Latest: <a href="https://github.com/creativescala/doodle/pull/243">#243</a> — Add Svg.renderToTag / Canvas.renderToTag for SVG backend</sub> |
-| [Team projects](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+user%3Aarshilkxwork) | 19 merged · 0 open | [BriefReady](https://github.com/arshilkxwork/briefready-codewarriors), [DualDrive](https://github.com/arshilkxwork/dualdrive) and [DecisionTrail](https://github.com/arshilkxwork/Hacktober-Fest), built with teammates.<br><sub>Latest: <a href="https://github.com/arshilkxwork/briefready-codewarriors/pull/44">#44</a> — Fix misread wording, review replies and masking</sub> |
+| [Team projects](https://github.com/pulls?q=is%3Apr+author%3Abyteayan+user%3Aarshilkxwork) | 36 merged · 1 open | [BriefReady](https://github.com/arshilkxwork/briefready-codewarriors), [DualDrive](https://github.com/arshilkxwork/dualdrive) and [DecisionTrail](https://github.com/arshilkxwork/Hacktober-Fest), built with teammates.<br><sub>Latest: <a href="https://github.com/arshilkxwork/briefready-codewarriors/pull/89">#89</a> — Warn that an all-inclusive price may hide extra costs</sub> |
 
 ## Open PRs
 
 Pull requests waiting for review or merge (refreshed automatically).
 
+- [arshilkxwork/briefready-codewarriors#90](https://github.com/arshilkxwork/briefready-codewarriors/pull/90) — Ask the backup model when the main AI model stalls
 - [openfoodfacts/openfoodfacts-contents#6](https://github.com/openfoodfacts/openfoodfacts-contents/pull/6) — feat(content): fill in the discover page
 - [openfoodfacts/openfoodfacts-contents#5](https://github.com/openfoodfacts/openfoodfacts-contents/pull/5) — feat(content): add the code of conduct page
 - [openfoodfacts/openfoodfacts-contents#4](https://github.com/openfoodfacts/openfoodfacts-contents/pull/4) — feat(content): add the vision and mission page
@@ -59,4 +60,4 @@ Java · Python · TypeScript · JavaScript · Scala · SvelteKit · Vue · React
 
 ---
 
-<sub>Auto-updated 2026-12-22 20:45 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-12-27 12:37 UTC · [workflow](.github/workflows/update-readme.yml)</sub>
