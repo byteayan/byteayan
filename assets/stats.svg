@@ -11,11 +11,11 @@
 <text x="25" y="98" class="label">Team project PRs merged</text>
 <text x="375" y="98" class="value" text-anchor="end">62</text>
 <text x="25" y="126" class="label">PRs open</text>
-<text x="375" y="126" class="value" text-anchor="end">10</text>
+<text x="375" y="126" class="value" text-anchor="end">12</text>
 <text x="25" y="154" class="label">Projects contributed to</text>
 <text x="375" y="154" class="value" text-anchor="end">13</text>
 <text x="25" y="182" class="label">Accepted discussion answers</text>
 <text x="375" y="182" class="value" text-anchor="end">2</text>
 <text x="25" y="210" class="label">Contributions in the last year</text>
-<text x="375" y="210" class="value" text-anchor="end">3,484</text>
+<text x="375" y="210" class="value" text-anchor="end">3,486</text>
 </svg>
