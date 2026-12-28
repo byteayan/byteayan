@@ -8,13 +8,13 @@
 <text x="25" y="35" class="title">Languages in my PRs</text>
 <clipPath id="bar"><rect x="25" y="52" width="395" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="52" width="140.14" height="8" fill="#3178c6"/>
-<rect x="165.14" y="52" width="73.53" height="8" fill="#b07219"/>
-<rect x="238.67" y="52" width="42.80" height="8" fill="#083fa1"/>
-<rect x="281.48" y="52" width="39.14" height="8" fill="#3572A5"/>
-<rect x="320.62" y="52" width="18.02" height="8" fill="#89e051"/>
-<rect x="338.64" y="52" width="16.92" height="8" fill="#ff3e00"/>
-<rect x="355.56" y="52" width="64.44" height="8" fill="#8b949e"/>
+<rect x="25.00" y="52" width="140.16" height="8" fill="#3178c6"/>
+<rect x="165.16" y="52" width="73.54" height="8" fill="#b07219"/>
+<rect x="238.70" y="52" width="42.81" height="8" fill="#083fa1"/>
+<rect x="281.51" y="52" width="39.15" height="8" fill="#3572A5"/>
+<rect x="320.66" y="52" width="18.02" height="8" fill="#89e051"/>
+<rect x="338.68" y="52" width="16.87" height="8" fill="#ff3e00"/>
+<rect x="355.55" y="52" width="64.45" height="8" fill="#8b949e"/>
 </g>
 <circle cx="30" cy="83" r="5" fill="#3178c6"/>
 <text x="42" y="88" class="label">TypeScript <tspan class="value">35.5%</tspan></text>
